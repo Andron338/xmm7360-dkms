@@ -7,8 +7,7 @@ Confirmed working with this C port on the **Lenovo ThinkPad T14s (Intel)**
 (Fibocom L850 / XMM7360) under Arch Linux, kernels 6.18-lts and 7.x.
 See [DEVICES.md](DEVICES.md) for the full list of tested devices.
 
-> ⚠️ _In development. No support provided. May not work, may crash your
-> computer, may singe your jaffles._
+> No longer in development since i dont have a working device to test it on
 
 [![Tests](https://github.com/Andron338/xmm7360-dkms/actions/workflows/tests.yaml/badge.svg)](https://github.com/Andron338/xmm7360-dkms/actions/workflows/tests.yaml)
 [![Kernel Module CI](https://github.com/Andron338/xmm7360-dkms/actions/workflows/kernel-module-ci.yaml/badge.svg)](https://github.com/Andron338/xmm7360-dkms/actions/workflows/kernel-module-ci.yaml)
